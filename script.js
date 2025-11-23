@@ -36,6 +36,7 @@ document.getElementById("sortAsc").addEventListener("click", () => {
 })
 
 
+
 // Sort functionality (Z-A)
 // When clicked should display data in descending order
 document.getElementById("sortDesc").addEventListener("click", () => {
