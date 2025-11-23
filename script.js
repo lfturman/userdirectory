@@ -42,4 +42,4 @@ document.getElementById("sortDesc").addEventListener("click", () => {
     const sorted = [...users].sort((a,b) => b.name.localeCompare(a.name));
 
     renderusers(sorted);
-    })
+})
